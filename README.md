@@ -1,5 +1,10 @@
 # Tourch Navbar
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hegdev2026/tourch_navbar/main/doc/demo.gif" alt="tourch_navbar demo">
+</p>
+
+
 ![touch_navbar](https://github.com/user-attachments/assets/13ac3146-b668-4121-b36e-42152c850c36)
 
 
